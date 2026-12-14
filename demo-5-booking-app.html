@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mẫu 5: Booking Mobile-First — Bản Mây – Hazy Gable Homestay & Coffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  
+  .demo-ribbon { position: sticky; top: 0; z-index: 90; background: #141210; color: #f6f1ea; border-bottom: 1px solid rgba(255,255,255,.12); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .demo-ribbon-inner { max-width: 1200px; margin: 0 auto; padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; overflow-x: auto; }
+  .dr-label { font-size: 11px; letter-spacing: .12em; font-weight: 700; color: #e2b47c; white-space: nowrap; }
+  .dr-links { display: flex; gap: 6px; white-space: nowrap; }
+  .dr-links a { color: #d6cfc6; text-decoration: none; font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 99px; transition: .15s; }
+  .dr-links a:hover { background: rgba(255,255,255,.12); color: #fff; }
+  .dr-links a.active { background: #e2b47c; color: #191511; }
+
+  :root { --bg:#F7F8FA; --card:#FFFFFF; --ink:#111827; --muted:#4B5563; --teal:#0F766E; --teal-soft:#E6F4F1; --line:#E5E7EB; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Be Vietnam Pro", sans-serif; line-height:1.55; padding-bottom:74px; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 16px; }
+  .top-hero { padding:22px 0 18px; }
+  .title-bar { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px; margin-bottom:14px; }
+  .title-bar h1 { margin:0; font-size:clamp(22px, 3.6vw, 32px); letter-spacing:-.02em; }
+  .trust-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; font-size:13px; color:var(--muted); }
+  .trust-pill { background:var(--teal-soft); color:var(--teal); font-weight:700; padding:3px 10px; border-radius:99px; font-size:12px; }
+  .photo-grid-5 { display:grid; grid-template-columns:2fr 1fr 1fr; grid-template-rows:190px 190px; gap:8px; border-radius:18px; overflow:hidden; }
+  .photo-grid-5 img { width:100%; height:100%; object-fit:cover; display:block; }
+  .photo-grid-5 img:first-child { grid-row:1 / 3; }
+  .main-2col { display:grid; grid-template-columns:1.25fr .95fr; gap:24px; align-items:start; margin-top:24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:16px; }
+  .card h2 { margin:0 0 12px; font-size:18px; }
+  .sticky-col { position:sticky; top:56px; }
+  .room-item { border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-bottom:14px; display:grid; grid-template-columns:190px 1fr; background:#fff; }
+  .room-item img { width:100%; height:100%; min-height:175px; object-fit:cover; }
+  .room-item-in { padding:14px 16px; }
+  .room-item-in h3 { margin:0 0 4px; font-size:17px; }
+  .ri-price { color:var(--teal); font-weight:800; font-size:18px; }
+  .ri-tags { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0; }
+  .ri-tags span { font-size:11.5px; background:#F3F4F6; color:#374151; padding:3px 8px; border-radius:6px; }
+  .pick-btn { border:none; background:var(--teal-soft); color:var(--teal); font-weight:700; padding:7px 12px; border-radius:8px; cursor:pointer; font-size:12.5px; }
+  .pick-btn:hover { background:var(--teal); color:#fff; }
+  .check-list { display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:13.5px; }
+  .check-ok { background:#F0FDF9; border:1px solid #CCFBF1; padding:10px 12px; border-radius:10px; }
+  .check-no { background:#FFF7ED; border:1px solid #FFEDD5; padding:10px 12px; border-radius:10px; }
+  
+  .bm-booking { border-radius: 18px; padding: 22px; }
+  .bm-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .bm-field { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; font-weight: 600; }
+  .bm-field input, .bm-field select { width: 100%; padding: 10px 12px; border-radius: 10px; font-size: 14px; font-family: inherit; }
+  .bm-toggle { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 13.5px; cursor: pointer; }
+  .bm-toggle input { width: 18px; height: 18px; }
+  .bm-note-cap { margin-top: 8px; font-size: 12.5px; opacity: .78; }
+  .bm-result { margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(128,128,128,.35); display: flex; flex-direction: column; gap: 12px; }
+  .bm-prices { display: flex; flex-wrap: wrap; gap: 24px; align-items: baseline; }
+  .bm-prices small { display: block; font-size: 12px; opacity: .75; }
+  .bm-prices strong { font-size: 28px; letter-spacing: -.02em; }
+  .bm-prices b { font-size: 19px; }
+  .bm-breakdown { font-size: 13px; line-height: 1.55; opacity: .88; }
+  .bm-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .bm-btn-primary, .bm-btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 18px; border-radius: 12px; font-weight: 700; font-size: 14px; cursor: pointer; text-decoration: none; border: 1px solid transparent; }
+  @media (max-width: 820px) { .bm-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .bm-grid { grid-template-columns: 1fr; } .bm-actions { flex-direction: column; } .bm-btn-primary, .bm-btn-outline { width: 100%; } }
+
+  .bm-booking { background:#fff; border:2px solid var(--teal); box-shadow:0 14px 36px rgba(15,118,110,.12); }
+  .bm-grid { grid-template-columns:repeat(2,1fr); }
+  .bm-field input, .bm-field select { background:#F9FAFB; border:1px solid #D1D5DB; color:var(--ink); }
+  .bm-prices strong { color:var(--teal); }
+  .bm-btn-primary { background:var(--teal); color:#fff; }
+  .bm-btn-outline { border-color:var(--teal); color:var(--teal); background:#fff; }
+  .bottom-bar { display:none; }
+  @media (max-width:900px) {
+    .main-2col { grid-template-columns:1fr; }
+    .sticky-col { position:static; }
+    .photo-grid-5 { grid-template-columns:1fr 1fr; grid-template-rows:200px 120px; }
+    .photo-grid-5 img:first-child { grid-column:1 / -1; grid-row:1; }
+    .photo-grid-5 img:nth-child(n+4) { display:none; }
+    .room-item { grid-template-columns:1fr; }
+    .check-list { grid-template-columns:1fr; }
+    .bottom-bar { display:flex; position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--line); padding:10px 14px calc(10px + env(safe-area-inset-bottom)); align-items:center; justify-content:space-between; z-index:80; box-shadow:0 -4px 16px rgba(0,0,0,.08); }
+  }
+</style>
+</head>
+<body>
+<div class="demo-ribbon">
+    <div class="demo-ribbon-inner">
+      <span class="dr-label">BẢN MÂY DEMO</span>
+      <nav class="dr-links">
+        <a href="index.html" class="">← 5 Mẫu</a><a href="demo-1-editorial-may.html" class="">1. Editorial</a><a href="demo-2-dark-cinema.html" class="">2. Điện Ảnh</a><a href="demo-3-glass-modern.html" class="">3. Kính Mờ</a><a href="demo-4-botanical-rustic.html" class="">4. Thiên Nhiên</a><a href="demo-5-booking-app.html" class="active">5. Booking App</a>
+      </nav>
+    </div>
+  </div>
+<div class="wrap">
+  <section class="top-hero">
+    <div class="title-bar">
+      <div>
+        <h1>Bản Mây – Hazy Gable Homestay & Coffee</h1>
+        <div class="trust-row">
+          <span class="trust-pill">✓ Đặt trực tiếp chủ home · Không phí sàn</span>
+          <span>📍 Thôn 16, xã Lộc Thành (Bảo Lâm 3), Bảo Lộc, Lâm Đồng</span>
+          <span>📞 0779 721 107</span>
+        </div>
+      </div>
+      <div>
+        <a href="https://maps.app.goo.gl/qNfewFXL1JX1gfJ86" target="_blank" style="color:var(--teal);font-weight:700;font-size:13.5px;text-decoration:none;">Xem vị trí trên Google Maps ↗</a>
+      </div>
+    </div>
+
+    <div class="photo-grid-5">
+      <img src="assets/hero-clouds-coffee.jpg" alt="Săn mây Bản Mây" />
+      <img src="assets/master-day.jpg" alt="Phòng Master" />
+      <img src="assets/room1-bed-clouds.jpg" alt="Phòng số 1" />
+      <img src="assets/bbq-night.jpg" alt="BBQ buổi tối" />
+      <img src="assets/hero-sunrise-chairs.jpg" alt="Bình minh săn mây" />
+    </div>
+  </section>
+
+  <div class="main-2col">
+    <div>
+      <div class="card">
+        <h2>Chọn hạng phòng (3 căn · tối đa 18 khách)</h2>
+        
+        <div class="room-item">
+          <img src="assets/master-day.jpg" alt="Phòng Master" />
+          <div class="room-item-in">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+              <div>
+                <h3>Phòng Master</h3>
+                <small style="color:var(--teal);font-weight:600;">Riêng tư nhất · 1 căn độc lập</small>
+              </div>
+              <div style="text-align:right;">
+                <div class="ri-price">1.000.000đ</div>
+                <small style="color:var(--muted);">/khách/đêm</small>
+              </div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin:6px 0;">Căn nhà trắng tách biệt giữa thảm cỏ và giàn hoa giấy. Ô kính lớn săn mây ngay tại giường King 1m8×2m, ban công riêng, sân BBQ riêng tư và WC riêng.</p>
+            <div class="ri-tags"><span>Giường King 1m8×2m</span><span>Sân BBQ riêng</span><span>Ban công riêng</span><span>WC riêng · Quạt mát</span></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <small style="color:var(--muted);">Tết Mùng 1–5: 1,1tr/khách</small>
+              <button class="pick-btn" onclick="selectRoom('master')">Chọn phòng này</button>
+            </div>
+          </div>
+        </div>
+        <div class="room-item">
+          <img src="assets/room1-bed-clouds.jpg" alt="Phòng số 1" />
+          <div class="room-item-in">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+              <div>
+                <h3>Phòng số 1</h3>
+                <small style="color:var(--teal);font-weight:600;">View biển mây tràn ngập · 2–8 khách</small>
+              </div>
+              <div style="text-align:right;">
+                <div class="ri-price">1.000.000đ</div>
+                <small style="color:var(--muted);">/khách/đêm</small>
+              </div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin:6px 0;">Ô kính góc 2 mặt hướng thẳng biển mây buổi sớm. Tầng trệt có giường 1m6×2m, cầu thang có tay vịn lên gác rộng 3 nệm đôi — lý tưởng cho nhóm bạn & gia đình.</p>
+            <div class="ri-tags"><span>View mây 2 mặt kính</span><span>Gác 3 nệm đôi</span><span>Cầu thang có tay vịn</span><span>WC riêng</span></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <small style="color:var(--muted);">>4 người lớn: 900k/khách · Tết: 1,1tr</small>
+              <button class="pick-btn" onclick="selectRoom('room1')">Chọn phòng này</button>
+            </div>
+          </div>
+        </div>
+        <div class="room-item">
+          <img src="assets/room1-exterior-wide.jpg" alt="Phòng số 2" />
+          <div class="room-item-in">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+              <div>
+                <h3>Phòng số 2</h3>
+                <small style="color:var(--teal);font-weight:600;">Gác rộng tiết kiệm · 2–8 khách</small>
+              </div>
+              <div style="text-align:right;">
+                <div class="ri-price">900.000đ</div>
+                <small style="color:var(--muted);">/khách/đêm</small>
+              </div>
+            </div>
+            <p style="font-size:13px;color:var(--muted);margin:6px 0;">Không gian thoáng sáng cùng khu nhà trắng 2 tầng với gác rộng ấm cúng, WC riêng và ban công chung — mức giá mềm nhất cho nhóm đông cần nghỉ dưỡng yên bình.</p>
+            <div class="ri-tags"><span>Tối đa 8 khách</span><span>Gác lửng rộng</span><span>Giá mềm cho nhóm</span><span>WC riêng</span></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <small style="color:var(--muted);">>4 người lớn: 850k/khách · Tết: 1tr</small>
+              <button class="pick-btn" onclick="selectRoom('room2')">Chọn phòng này</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Bao gồm trong gói &amp; Lưu ý thật lòng trước khi cọc</h2>
+        <div class="check-list">
+          <div class="check-ok">
+            <strong style="color:var(--teal);">✓ Đã bao gồm trong giá trọn gói</strong>
+            <ul style="margin:6px 0 0;padding-left:16px;font-size:13px;">
+              <li>Phòng nghỉ WC riêng, nước nóng, quạt mát, đồ vệ sinh cơ bản</li>
+              <li>BBQ tối (quản gia nhóm sẵn than hồng, khách tự nướng)</li>
+              <li>Ăn sáng mì tôm + trứng (06h30–09h00) &amp; 1 thức uống sáng (cafe/nước ngọt/trà gừng)</li>
+              <li>Đậu xe máy &amp; ô tô 4–7 chỗ miễn phí (camera 24/7)</li>
+              <li>Giảm 10% khi ở ≥2 đêm (ngày thường/cuối tuần) · Không ăn uống trừ 250k/khách</li>
+            </ul>
+          </div>
+          <div class="check-no">
+            <strong style="color:#C2410C;">! Lưu ý để trải nghiệm đúng kỳ vọng</strong>
+            <ul style="margin:6px 0 0;padding-left:16px;font-size:13px;">
+              <li>Không có máy lạnh, hồ bơi; máy sấy tóc &amp; ấm siêu tốc dùng chung (mượn chị quản gia)</li>
+              <li>Wi-Fi lướt web/MXH cơ bản; loa kéo dùng đến 22h00</li>
+              <li>Không nhận thú cưng toàn khuôn viên; cấm sầu riêng trong phòng/tủ lạnh</li>
+              <li>Cấm pháo, đèn trời, đốt lửa trại; bắt buộc CCCD/VNeID mức 2 (không nhận &lt;18t đi riêng)</li>
+              <li>Xe 16 chỗ đậu chân dốc 500m–1km; cần xe đưa lên dốc liên hệ dịch vụ ngoài 500k/chiều (5 người)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Tiện ích gọi thêm &amp; Thanh toán</h2>
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--muted);">
+          <li><b>Cơm gia đình:</b> 50.000đ/người (cơm, 1 món mặn, 1 món canh, rau — báo trước anh Phước/chị Lệ).</li>
+          <li><b>BBQ gọi thêm:</b> 300.000đ/khách (báo trước ≥8h) · <b>Nước suối thêm:</b> 15k/chai · <b>Đá uống bia:</b> 50k/bao.</li>
+          <li><b>Giặt sấy tự thao tác:</b> 100.000đ/lần (tối đa 10 món, không ủi).</li>
+          <li><b>STK nhận cọc duy nhất:</b> Vietcombank · 7779721107 · Trần Văn Phước (chưa xuất VAT, cấp phiếu thu chữ ký quản gia).</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="sticky-col" id="dat-phong">
+      <h2 style="margin:0 0 10px;font-size:18px;color:var(--teal);">⚡ Tính tổng tiền &amp; Gửi đơn ngay</h2>
+      
+  <div id="bm-booking" class="bm-booking ">
+    <div class="bm-grid">
+      <label class="bm-field">
+        <span>Chọn hạng phòng</span>
+        <select data-bm="room">
+          <option value="master">Phòng Master (1tr/khách · chuẩn 2 NL)</option>
+          <option value="room1">Phòng số 1 (1tr · >4 NL: 900k · 2–8 khách)</option>
+          <option value="room2">Phòng số 2 (900k · >4 NL: 850k · 2–8 khách)</option>
+        </select>
+      </label>
+      <label class="bm-field">
+        <span>Loại ngày đi</span>
+        <select data-bm="tier">
+          <option value="weekday">Ngày thường (T2–T5)</option>
+          <option value="weekend" selected>Cuối tuần (T6–CN · đồng giá)</option>
+          <option value="holiday">Dịp Lễ lớn (+10%)</option>
+          <option value="tet">Tết Âm lịch (Mùng 1–5)</option>
+        </select>
+      </label>
+      <label class="bm-field">
+        <span>Ngày nhận phòng</span>
+        <input type="date" data-bm="checkin" />
+      </label>
+      <label class="bm-field">
+        <span>Số đêm</span>
+        <input type="number" min="1" max="14" value="1" data-bm="nights" />
+      </label>
+      <label class="bm-field">
+        <span>Người lớn (≥12t)</span>
+        <input type="number" min="1" max="8" value="2" data-bm="adults" />
+      </label>
+      <label class="bm-field">
+        <span>Trẻ em (3–11t)</span>
+        <input type="number" min="0" max="6" value="0" data-bm="kidsMid" />
+      </label>
+      <label class="bm-field">
+        <span>Bé dưới 3 tuổi (miễn phí)</span>
+        <input type="number" min="0" max="4" value="0" data-bm="kidsFree" />
+      </label>
+      <label class="bm-field">
+        <span>Tên &amp; SĐT liên hệ</span>
+        <input type="text" data-bm="guestName" placeholder="VD: Anh Nam - 09xx..." />
+      </label>
+    </div>
+    <label class="bm-toggle">
+      <input type="checkbox" data-bm="noMeal" />
+      <span>Chỉ lưu trú — không dùng BBQ tối, không ăn sáng, không cafe (<b>trừ 250.000đ/khách/đêm</b>)</span>
+    </label>
+    <div class="bm-note-cap" data-bm-out="capNote"></div>
+    <div class="bm-result">
+      <div class="bm-prices">
+        <div><small>Tạm tính tổng cộng</small><strong data-bm-out="total">2.000.000đ</strong></div>
+        <div><small>Tiền cọc giữ phòng</small><b data-bm-out="deposit">500.000đ</b></div>
+      </div>
+      <div class="bm-breakdown" data-bm-out="breakdown"></div>
+      <div class="bm-actions">
+        <button type="button" class="bm-btn-primary" data-bm-action="copy">📋 Copy đơn đặt phòng gửi Zalo</button>
+        <a class="bm-btn-outline" href="https://zalo.me/0779721107" target="_blank" rel="noopener">💬 Mở Zalo 0779 721 107</a>
+      </div>
+    </div>
+  </div>
+    </aside>
+  </div>
+</div>
+
+<div class="bottom-bar">
+  <div><small style="display:block;color:var(--muted);font-size:11.5px;">Trọn gói từ</small><strong style="color:var(--teal);font-size:17px;">900.000đ / khách</strong></div>
+  <a href="#dat-phong" style="background:var(--teal);color:#fff;padding:10px 18px;border-radius:10px;font-weight:700;text-decoration:none;font-size:14px;">Tính giá &amp; Đặt ngay</a>
+</div>
+<script src="shared-booking.js"></script>
+<script>
+  initBanMayBooking('bm-booking');
+  function selectRoom(key) {
+    const sel = document.querySelector('#bm-booking [data-bm="room"]');
+    if (sel) { sel.value = key; sel.dispatchEvent(new Event('change')); }
+    document.getElementById('dat-phong').scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+</body></html>

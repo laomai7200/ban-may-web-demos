@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>5 Mẫu Web Demo — Bản Mây – Hazy Gable Homestay & Coffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; background:#F6F3EE; color:#1E1A16; font-family:"Be Vietnam Pro", -apple-system, sans-serif; line-height:1.55; }
+  .wrap { max-width:1120px; margin:0 auto; padding:28px 16px 64px; }
+  .hero { background:#1B1815; color:#F8F4EE; border-radius:24px; padding:32px 28px; margin-bottom:26px; }
+  .hero small { color:#E8B372; letter-spacing:.14em; font-weight:700; text-transform:uppercase; font-size:11.5px; }
+  .hero h1 { margin:8px 0 10px; font-size:clamp(24px, 4.5vw, 38px); line-height:1.2; }
+  .hero p { margin:0; color:#CFC7BD; font-size:14.5px; max-width:740px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(310px, 1fr)); gap:18px; }
+  .card { background:#fff; border:1px solid #E5DDD2; border-radius:20px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 8px 24px rgba(0,0,0,.04); transition:transform .15s; }
+  .card:hover { transform:translateY(-3px); }
+  .thumb { position:relative; height:210px; overflow:hidden; }
+  .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+  .badge { position:absolute; top:12px; left:12px; background:rgba(20,16,12,.82); color:#F3C685; font-weight:800; font-size:12px; padding:5px 11px; border-radius:99px; }
+  .body { padding:18px 20px 20px; flex:1; display:flex; flex-direction:column; }
+  .body h2 { margin:0 0 6px; font-size:17.5px; }
+  .vibe { font-size:13px; color:#8C5228; font-weight:600; margin-bottom:8px; }
+  .best { font-size:13.5px; color:#5A524A; margin:0 0 16px; }
+  .acts { margin-top:auto; display:flex; gap:8px; }
+  .btn-view { flex:1; text-align:center; background:#1E1A16; color:#fff; text-decoration:none; padding:11px 14px; border-radius:11px; font-weight:700; font-size:13.5px; }
+  .btn-pick { border:1px solid #D5C8B7; background:#FAF7F2; color:#5A3A1E; padding:11px 12px; border-radius:11px; font-weight:700; font-size:13px; cursor:pointer; }
+  .btn-pick:hover { background:#8C5228; color:#fff; border-color:#8C5228; }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:#1E6B3A; color:#fff; padding:10px 18px; border-radius:99px; font-weight:700; font-size:13.5px; display:none; z-index:99; box-shadow:0 8px 24px rgba(0,0,0,.22); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <small>Trình duyệt chọn giao diện Website chính thức · Bản Mây – Hazy Gable</small>
+    <h1>5 Mẫu Website Demo cho Anh Phước chọn</h1>
+    <p>Cả 5 mẫu đều dùng <strong>100% ảnh thật của Bản Mây</strong> và đã nạp sẵn <strong>bảng giá + công cụ tính tiền đặt phòng tự động theo đúng 89 luật V4</strong> anh Phước vừa chốt. Anh bấm xem thử từng mẫu trên điện thoại hoặc máy tính, ưng phong cách nào bấm <strong>"⭐ Chọn mẫu này"</strong> để copy gửi Zalo nhé!</p>
+  </header>
+
+  <div class="grid">
+    
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/hero-clouds-coffee.jpg" alt="Mẫu 1 · Editorial Tối Giản — "Chạm Mây 1.000m"" />
+        <span class="badge">MẪU 01</span>
+      </div>
+      <div class="body">
+        <h2>Mẫu 1 · Editorial Tối Giản — "Chạm Mây 1.000m"</h2>
+        <div class="vibe">Sang trọng kiểu tạp chí resort (Kem ấm · Chữ Serif · Ảnh biển mây khổ lớn)</div>
+        <p class="best">Hợp khách cặp đôi, gia đình gu tinh tế, nâng tầm thương hiệu Bản Mây cao cấp.</p>
+        <div class="acts">
+          <a class="btn-view" href="demo-1-editorial-may.html">Xem trực tiếp →</a>
+          <button class="btn-pick" onclick="pickDemo('Mẫu 1 · Editorial Tối Giản — "Chạm Mây 1.000m"')">⭐ Chọn mẫu</button>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/hero-golden-clouds.jpg" alt="Mẫu 2 · Điện Ảnh Bình Minh — "Săn Mây & Đêm BBQ"" />
+        <span class="badge">MẪU 02</span>
+      </div>
+      <div class="body">
+        <h2>Mẫu 2 · Điện Ảnh Bình Minh — "Săn Mây & Đêm BBQ"</h2>
+        <div class="vibe">Dark Luxury điện ảnh (Nền than đêm · Vàng bình minh · Đêm BBQ & Bình minh)</div>
+        <p class="best">Cực kỳ ấn tượng khi khách mở từ Facebook/TikTok — làm bật rực rỡ ảnh mây vàng và đèn đêm.</p>
+        <div class="acts">
+          <a class="btn-view" href="demo-2-dark-cinema.html">Xem trực tiếp →</a>
+          <button class="btn-pick" onclick="pickDemo('Mẫu 2 · Điện Ảnh Bình Minh — "Săn Mây & Đêm BBQ"')">⭐ Chọn mẫu</button>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/room1-exterior.jpg" alt="Mẫu 3 · Kiến Trúc Kính Mờ — "Hazy Gable Nordic"" />
+        <span class="badge">MẪU 03</span>
+      </div>
+      <div class="body">
+        <h2>Mẫu 3 · Kiến Trúc Kính Mờ — "Hazy Gable Nordic"</h2>
+        <div class="vibe">Hiện đại Bắc Âu (Trắng sương mờ · Glassmorphism · Đúng chất nhà trắng kính lớn)</div>
+        <p class="best">Đồng bộ tuyệt đối với kiến trúc thật màu trắng — sạch sẽ, hiện đại, trẻ trung.</p>
+        <div class="acts">
+          <a class="btn-view" href="demo-3-glass-modern.html">Xem trực tiếp →</a>
+          <button class="btn-pick" onclick="pickDemo('Mẫu 3 · Kiến Trúc Kính Mờ — "Hazy Gable Nordic"')">⭐ Chọn mẫu</button>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/master-bougainvillea.jpg" alt="Mẫu 4 · Thiên Nhiên Mộc Mạc — "Đồi Hoa Dã Quỳ"" />
+        <span class="badge">MẪU 04</span>
+      </div>
+      <div class="body">
+        <h2>Mẫu 4 · Thiên Nhiên Mộc Mạc — "Đồi Hoa Dã Quỳ"</h2>
+        <div class="vibe">Gần gũi cao nguyên (Xanh thông · Vàng dã quỳ · Kể chuyện 1 ngày ở Bản Mây)</div>
+        <p class="best">Tạo cảm giác ấm áp như về nhà, tôn vẻ đẹp vườn hoa giấy, hoa dã quỳ và cơm nhà 50k.</p>
+        <div class="acts">
+          <a class="btn-view" href="demo-4-botanical-rustic.html">Xem trực tiếp →</a>
+          <button class="btn-pick" onclick="pickDemo('Mẫu 4 · Thiên Nhiên Mộc Mạc — "Đồi Hoa Dã Quỳ"')">⭐ Chọn mẫu</button>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/room1-bed-clouds.jpg" alt="Mẫu 5 · Siêu Thực Chiến — "Booking Mobile-First App"" />
+        <span class="badge">MẪU 05</span>
+      </div>
+      <div class="body">
+        <h2>Mẫu 5 · Siêu Thực Chiến — "Booking Mobile-First App"</h2>
+        <div class="vibe">Tối ưu chốt đơn như Airbnb/Agoda (Tính tiền tự động ngay bên cạnh · 1 chạm gửi Zalo)</div>
+        <p class="best">Tỷ lệ khách chốt đặt phòng cao nhất trên điện thoại — rõ giá, rõ quyền lợi, không rườm rà.</p>
+        <div class="acts">
+          <a class="btn-view" href="demo-5-booking-app.html">Xem trực tiếp →</a>
+          <button class="btn-pick" onclick="pickDemo('Mẫu 5 · Siêu Thực Chiến — "Booking Mobile-First App"')">⭐ Chọn mẫu</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+function pickDemo(name) {
+  const msg = "Anh chọn giao diện Website Bản Mây: " + name + " (hoặc ghi thêm phần muốn chỉnh sửa tại đây).";
+  const show = () => {
+    const t = document.getElementById('toast');
+    t.textContent = 'Đã copy lựa chọn "' + name + '" — Dán gửi Zalo ngay!';
+    t.style.display = 'block';
+    setTimeout(() => t.style.display = 'none', 3000);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(msg).then(show).catch(() => window.prompt('Copy gửi Zalo:', msg));
+  } else {
+    window.prompt('Copy gửi Zalo:', msg);
+  }
+}
+</script>
+</body></html>
