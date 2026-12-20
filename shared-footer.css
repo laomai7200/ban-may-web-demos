@@ -64,8 +64,8 @@
   border: 1px solid rgba(230, 168, 92, 0.34);
 }
 .bm-badge-seal {
-  width: 40px;
-  height: 40px;
+  width: 46px;
+  height: 46px;
   border-radius: 50%;
   background: linear-gradient(135deg, #EAB168, #BC782A);
   color: #15100A;
@@ -73,19 +73,20 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  line-height: 1;
+  line-height: 1.05;
   flex-shrink: 0;
   font-family: "Be Vietnam Pro", sans-serif;
 }
 .bm-badge-seal span {
-  font-size: 8.5px;
+  font-size: 7.5px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .bm-badge-seal b {
-  font-size: 11.5px;
+  font-size: 10.5px;
   font-weight: 800;
+  letter-spacing: -0.02em;
   margin-top: 1px;
 }
 .bm-badge-txt {
