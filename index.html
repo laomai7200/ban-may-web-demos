@@ -4,130 +4,140 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="noindex, nofollow" />
-<title>5 Mẫu Web Demo — Bản Mây – Hazy Gable Homestay & Coffee</title>
+<title>3 Mẫu Website Kết Hợp (Mẫu 2 × Mẫu 1) — Bản Mây – Hazy Gable Homestay & Coffee</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing:border-box; }
-  body { margin:0; background:#F6F3EE; color:#1E1A16; font-family:"Be Vietnam Pro", -apple-system, sans-serif; line-height:1.55; }
-  .wrap { max-width:1120px; margin:0 auto; padding:28px 16px 64px; }
-  .hero { background:#1B1815; color:#F8F4EE; border-radius:24px; padding:32px 28px; margin-bottom:26px; }
-  .hero small { color:#E8B372; letter-spacing:.14em; font-weight:700; text-transform:uppercase; font-size:11.5px; }
-  .hero h1 { margin:8px 0 10px; font-size:clamp(24px, 4.5vw, 38px); line-height:1.2; }
-  .hero p { margin:0; color:#CFC7BD; font-size:14.5px; max-width:740px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(310px, 1fr)); gap:18px; }
-  .card { background:#fff; border:1px solid #E5DDD2; border-radius:20px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 8px 24px rgba(0,0,0,.04); transition:transform .15s; }
-  .card:hover { transform:translateY(-3px); }
-  .thumb { position:relative; height:210px; overflow:hidden; }
-  .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
-  .badge { position:absolute; top:12px; left:12px; background:rgba(20,16,12,.82); color:#F3C685; font-weight:800; font-size:12px; padding:5px 11px; border-radius:99px; }
-  .body { padding:18px 20px 20px; flex:1; display:flex; flex-direction:column; }
-  .body h2 { margin:0 0 6px; font-size:17.5px; }
-  .vibe { font-size:13px; color:#8C5228; font-weight:600; margin-bottom:8px; }
-  .best { font-size:13.5px; color:#5A524A; margin:0 0 16px; }
-  .acts { margin-top:auto; display:flex; gap:8px; }
-  .btn-view { flex:1; text-align:center; background:#1E1A16; color:#fff; text-decoration:none; padding:11px 14px; border-radius:11px; font-weight:700; font-size:13.5px; }
-  .btn-pick { border:1px solid #D5C8B7; background:#FAF7F2; color:#5A3A1E; padding:11px 12px; border-radius:11px; font-weight:700; font-size:13px; cursor:pointer; }
-  .btn-pick:hover { background:#8C5228; color:#fff; border-color:#8C5228; }
-  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:#1E6B3A; color:#fff; padding:10px 18px; border-radius:99px; font-weight:700; font-size:13.5px; display:none; z-index:99; box-shadow:0 8px 24px rgba(0,0,0,.22); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #F5F0E8; color: #1E1A16; font-family: "Be Vietnam Pro", -apple-system, sans-serif; line-height: 1.6; }
+  h1, h2 { font-family: "Cormorant Garamond", Georgia, serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 30px 18px 68px; }
+  .hero { position: relative; overflow: hidden; background: #0E1117; color: #F7F3EC; border-radius: 26px; padding: 38px 34px; margin-bottom: 30px; border: 1px solid rgba(230,168,92,.25); }
+  .hero::after { content: ""; position: absolute; right: -100px; top: -120px; width: 380px; height: 380px; background: radial-gradient(circle, rgba(230,168,92,.22), transparent 65%); pointer-events: none; }
+  .hero small { display: inline-block; color: #E6A85C; letter-spacing: .16em; font-weight: 700; text-transform: uppercase; font-size: 11.5px; }
+  .hero h1 { margin: 8px 0 12px; font-size: clamp(30px, 4.8vw, 48px); line-height: 1.12; font-weight: 600; }
+  .hero h1 em { color: #F5CFA0; font-style: italic; font-weight: 500; }
+  .hero p { margin: 0 0 18px; color: #CFD6E0; font-size: 14.5px; max-width: 780px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips span { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); color: #EFE8DD; font-size: 12px; padding: 5px 12px; border-radius: 99px; font-weight: 500; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { background: #fff; border: 1px solid #E4DBCE; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(24,18,12,.06); transition: transform .18s; }
+  .card:hover { transform: translateY(-4px); }
+  .thumb { position: relative; aspect-ratio: 16/10; overflow: hidden; background: #14171D; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+  .card:hover .thumb img { transform: scale(1.04); }
+  .badge { position: absolute; top: 12px; left: 12px; background: rgba(14,17,23,.86); color: #E8AD62; font-weight: 700; font-size: 11.5px; letter-spacing: .1em; padding: 5px 12px; border-radius: 99px; border: 1px solid rgba(232,173,98,.45); }
+  .ratio { position: absolute; bottom: 10px; right: 12px; background: rgba(14,17,23,.8); color: #fff; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 99px; }
+  .body { padding: 22px 22px 24px; flex: 1; display: flex; flex-direction: column; }
+  .body h2 { margin: 0 0 6px; font-size: 26px; line-height: 1.15; color: #1C1612; }
+  .vibe { font-size: 13px; color: #8C4E22; font-weight: 600; margin-bottom: 10px; }
+  .best { font-size: 13.5px; color: #564D45; margin: 0 0 18px; }
+  .acts { margin-top: auto; display: flex; gap: 8px; }
+  .btn-view { flex: 1; text-align: center; background: #14171D; color: #fff; text-decoration: none; padding: 12px 14px; border-radius: 12px; font-weight: 700; font-size: 13.5px; }
+  .btn-view:hover { background: #8C4E22; }
+  .btn-pick { border: 1px solid #D6C7B3; background: #FAF6EF; color: #5B381B; padding: 12px 14px; border-radius: 12px; font-weight: 700; font-size: 13px; cursor: pointer; font-family: inherit; }
+  .btn-pick:hover { background: #E6A85C; color: #161009; border-color: #E6A85C; }
+
+  .archive { margin-top: 38px; background: #EFE8DC; border: 1px solid #E0D5C5; border-radius: 18px; padding: 18px 22px; }
+  .archive summary { cursor: pointer; font-weight: 700; font-size: 14px; color: #5A4B3E; }
+  .arch-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .arch-links a { background: #fff; border: 1px solid #DDD1BF; color: #3D332A; text-decoration: none; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 10px; }
+  .arch-links a:hover { border-color: #8C4E22; color: #8C4E22; }
+
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: #1E6B3A; color: #fff; padding: 11px 20px; border-radius: 99px; font-weight: 700; font-size: 13.5px; display: none; z-index: 99; box-shadow: 0 10px 26px rgba(0,0,0,.25); }
+  @media (max-width: 960px) { .grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
-    <small>Trình duyệt chọn giao diện Website chính thức · Bản Mây – Hazy Gable</small>
-    <h1>5 Mẫu Website Demo cho Anh Phước chọn</h1>
-    <p>Cả 5 mẫu đều dùng <strong>100% ảnh thật của Bản Mây</strong> và đã nạp sẵn <strong>bảng giá + công cụ tính tiền đặt phòng tự động theo đúng 89 luật V4</strong> anh Phước vừa chốt. Anh bấm xem thử từng mẫu trên điện thoại hoặc máy tính, ưng phong cách nào bấm <strong>"⭐ Chọn mẫu này"</strong> để copy gửi Zalo nhé!</p>
+    <small>Phiên bản tinh tuyển V2 · Bản Mây – Hazy Gable Homestay &amp; Coffee</small>
+    <h1>3 Mẫu Website Kết Hợp <em>Mẫu 2 Điện Ảnh × Mẫu 1 Editorial</em></h1>
+    <p>Cả 3 mẫu đều đã nạp <strong>bộ ảnh phòng &amp; không gian Home mới nhất (100% đúng từng căn, không lẫn phòng)</strong>, cập nhật <strong>bảng giá mới chốt 20/12/2026</strong>, <strong>hướng dẫn chỉ đường 2 chặng tránh đường Chi Lăng</strong>, bộ xem ảnh phóng to toàn màn hình (Lightbox) và công cụ tự tính giá gửi thẳng Zalo <strong>0779 721 107</strong>.</p>
+    <div class="chips">
+      <span>✓ 3 căn thật: Master · Phòng 1 · Phòng 2</span>
+      <span>✓ Album Không gian Home &amp; Sinh nhật BBQ</span>
+      <span>✓ Bảng giá mới 20/12 (trừ 300k không ăn)</span>
+      <span>✓ Chỉ đường 2 chặng tránh Chi Lăng</span>
+      <span>✓ Responsive mượt Điện thoại &amp; PC</span>
+    </div>
   </header>
 
   <div class="grid">
-    
     <article class="card">
       <div class="thumb">
-        <img src="assets/hero-clouds-coffee.jpg" alt="Mẫu 1 · Editorial Tối Giản — "Chạm Mây 1.000m"" />
-        <span class="badge">MẪU 01</span>
+        <img src="assets/master-new-sunrise-wide.jpg" alt="Mẫu 1: Bình Minh & Đêm Mây" />
+        <span class="badge">MẪU 01 · KHUYÊN DÙNG</span>
+        <span class="ratio">50% Mẫu 2 · 50% Mẫu 1</span>
       </div>
       <div class="body">
-        <h2>Mẫu 1 · Editorial Tối Giản — "Chạm Mây 1.000m"</h2>
-        <div class="vibe">Sang trọng kiểu tạp chí resort (Kem ấm · Chữ Serif · Ảnh biển mây khổ lớn)</div>
-        <p class="best">Hợp khách cặp đôi, gia đình gu tinh tế, nâng tầm thương hiệu Bản Mây cao cấp.</p>
+        <h2>Bình Minh &amp; Đêm Mây</h2>
+        <div class="vibe">Dual-Tone Điện Ảnh × Tạp Chí Sáng Ấm</div>
+        <p class="best">Mở đầu bằng Hero &amp; 2 khoảnh khắc Đêm BBQ – Bình minh nền than đêm điện ảnh (Mẫu 2), chuyển mượt sang nền kem sáng tạp chí cho 3 hạng phòng có bấm đổi ảnh &amp; Không gian Home (Mẫu 1), rồi chốt bằng khu tính giá nền tối cực sang.</p>
         <div class="acts">
-          <a class="btn-view" href="demo-1-editorial-may.html">Xem trực tiếp →</a>
-          <button class="btn-pick" onclick="pickDemo('Mẫu 1 · Editorial Tối Giản — "Chạm Mây 1.000m"')">⭐ Chọn mẫu</button>
+          <a class="btn-view" href="mau-1-binh-minh-dem-may.html">Xem trực tiếp →</a>
+          <button type="button" class="btn-pick" onclick="pickDemo('Mẫu 1: Bình Minh & Đêm Mây (Dual-Tone 50/50)')">⭐ Chọn</button>
         </div>
       </div>
     </article>
+
     <article class="card">
       <div class="thumb">
-        <img src="assets/hero-golden-clouds.jpg" alt="Mẫu 2 · Điện Ảnh Bình Minh — "Săn Mây & Đêm BBQ"" />
-        <span class="badge">MẪU 02</span>
+        <img src="assets/space-couple-sunrise-deck.jpg" alt="Mẫu 2: Hazy Gable Noir Editorial" />
+        <span class="badge">MẪU 02 · DARK LUXURY</span>
+        <span class="ratio">70% Mẫu 2 · 30% Mẫu 1</span>
       </div>
       <div class="body">
-        <h2>Mẫu 2 · Điện Ảnh Bình Minh — "Săn Mây & Đêm BBQ"</h2>
-        <div class="vibe">Dark Luxury điện ảnh (Nền than đêm · Vàng bình minh · Đêm BBQ & Bình minh)</div>
-        <p class="best">Cực kỳ ấn tượng khi khách mở từ Facebook/TikTok — làm bật rực rỡ ảnh mây vàng và đèn đêm.</p>
+        <h2>Hazy Gable Noir Editorial</h2>
+        <div class="vibe">Tạp Chí Nền Than Trầm · Vàng Champagne</div>
+        <p class="best">Giữ nguyên khí chất Dark Luxury ấn tượng của Mẫu 2 xuyên suốt toàn trang, nâng cấp lên bố cục tạp chí khổ rộng của Mẫu 1: Hero ghép ảnh bất đối xứng, hành trình 1 ngày 4 mốc giờ, và 3 chương phòng rộng kèm bảng giá so sánh trực quan.</p>
         <div class="acts">
-          <a class="btn-view" href="demo-2-dark-cinema.html">Xem trực tiếp →</a>
-          <button class="btn-pick" onclick="pickDemo('Mẫu 2 · Điện Ảnh Bình Minh — "Săn Mây & Đêm BBQ"')">⭐ Chọn mẫu</button>
+          <a class="btn-view" href="mau-2-hazy-noir-editorial.html">Xem trực tiếp →</a>
+          <button type="button" class="btn-pick" onclick="pickDemo('Mẫu 2: Hazy Gable Noir Editorial (70% Mẫu 2 x 30% Mẫu 1)')">⭐ Chọn</button>
         </div>
       </div>
     </article>
+
     <article class="card">
       <div class="thumb">
-        <img src="assets/room1-exterior.jpg" alt="Mẫu 3 · Kiến Trúc Kính Mờ — "Hazy Gable Nordic"" />
-        <span class="badge">MẪU 03</span>
+        <img src="assets/hero-sunrise-wide.jpg" alt="Mẫu 3: Sương Sớm Boutique" />
+        <span class="badge">MẪU 03 · BOUTIQUE RESORT</span>
+        <span class="ratio">65% Mẫu 1 · 35% Mẫu 2</span>
       </div>
       <div class="body">
-        <h2>Mẫu 3 · Kiến Trúc Kính Mờ — "Hazy Gable Nordic"</h2>
-        <div class="vibe">Hiện đại Bắc Âu (Trắng sương mờ · Glassmorphism · Đúng chất nhà trắng kính lớn)</div>
-        <p class="best">Đồng bộ tuyệt đối với kiến trúc thật màu trắng — sạch sẽ, hiện đại, trẻ trung.</p>
+        <h2>Sương Sớm Boutique</h2>
+        <div class="vibe">Nền Kem Sáng Thanh Lịch × Chương Điện Ảnh Giữa Trang</div>
+        <p class="best">Chủ đạo nền sáng thanh thoát kiểu resort Boutique cao cấp (cực dễ đọc ban ngày trên điện thoại), tích hợp tab lọc nhanh 3 hạng phòng và lồng nguyên 1 chương Bento Dark Cinema giữa trang tôn bật ảnh Đêm BBQ &amp; Biển Mây.</p>
         <div class="acts">
-          <a class="btn-view" href="demo-3-glass-modern.html">Xem trực tiếp →</a>
-          <button class="btn-pick" onclick="pickDemo('Mẫu 3 · Kiến Trúc Kính Mờ — "Hazy Gable Nordic"')">⭐ Chọn mẫu</button>
-        </div>
-      </div>
-    </article>
-    <article class="card">
-      <div class="thumb">
-        <img src="assets/master-bougainvillea.jpg" alt="Mẫu 4 · Thiên Nhiên Mộc Mạc — "Đồi Hoa Dã Quỳ"" />
-        <span class="badge">MẪU 04</span>
-      </div>
-      <div class="body">
-        <h2>Mẫu 4 · Thiên Nhiên Mộc Mạc — "Đồi Hoa Dã Quỳ"</h2>
-        <div class="vibe">Gần gũi cao nguyên (Xanh thông · Vàng dã quỳ · Kể chuyện 1 ngày ở Bản Mây)</div>
-        <p class="best">Tạo cảm giác ấm áp như về nhà, tôn vẻ đẹp vườn hoa giấy, hoa dã quỳ và cơm nhà 50k.</p>
-        <div class="acts">
-          <a class="btn-view" href="demo-4-botanical-rustic.html">Xem trực tiếp →</a>
-          <button class="btn-pick" onclick="pickDemo('Mẫu 4 · Thiên Nhiên Mộc Mạc — "Đồi Hoa Dã Quỳ"')">⭐ Chọn mẫu</button>
-        </div>
-      </div>
-    </article>
-    <article class="card">
-      <div class="thumb">
-        <img src="assets/room1-bed-clouds.jpg" alt="Mẫu 5 · Siêu Thực Chiến — "Booking Mobile-First App"" />
-        <span class="badge">MẪU 05</span>
-      </div>
-      <div class="body">
-        <h2>Mẫu 5 · Siêu Thực Chiến — "Booking Mobile-First App"</h2>
-        <div class="vibe">Tối ưu chốt đơn như Airbnb/Agoda (Tính tiền tự động ngay bên cạnh · 1 chạm gửi Zalo)</div>
-        <p class="best">Tỷ lệ khách chốt đặt phòng cao nhất trên điện thoại — rõ giá, rõ quyền lợi, không rườm rà.</p>
-        <div class="acts">
-          <a class="btn-view" href="demo-5-booking-app.html">Xem trực tiếp →</a>
-          <button class="btn-pick" onclick="pickDemo('Mẫu 5 · Siêu Thực Chiến — "Booking Mobile-First App"')">⭐ Chọn mẫu</button>
+          <a class="btn-view" href="mau-3-suong-som-boutique.html">Xem trực tiếp →</a>
+          <button type="button" class="btn-pick" onclick="pickDemo('Mẫu 3: Sương Sớm Boutique (65% Mẫu 1 x 35% Mẫu 2)')">⭐ Chọn</button>
         </div>
       </div>
     </article>
   </div>
+
+  <details class="archive">
+    <summary>📂 Xem lại 5 mẫu vòng 1 (bản phác thảo ban đầu để đối chiếu)</summary>
+    <div class="arch-links">
+      <a href="demo-1-editorial-may.html">Vòng 1 · Mẫu 1 Editorial cũ</a>
+      <a href="demo-2-dark-cinema.html">Vòng 1 · Mẫu 2 Dark Cinema cũ</a>
+      <a href="demo-3-glass-modern.html">Vòng 1 · Mẫu 3 Kính Mờ cũ</a>
+      <a href="demo-4-botanical-rustic.html">Vòng 1 · Mẫu 4 Thiên Nhiên cũ</a>
+      <a href="demo-5-booking-app.html">Vòng 1 · Mẫu 5 Booking App cũ</a>
+    </div>
+  </details>
 </div>
+
 <div class="toast" id="toast"></div>
 <script>
 function pickDemo(name) {
-  const msg = "Anh chọn giao diện Website Bản Mây: " + name + " (hoặc ghi thêm phần muốn chỉnh sửa tại đây).";
+  const msg = 'Anh chọn giao diện Website Bản Mây: ' + name + ' (ghi chú thêm nếu muốn chỉnh sửa).';
   const show = () => {
     const t = document.getElementById('toast');
-    t.textContent = 'Đã copy lựa chọn "' + name + '" — Dán gửi Zalo ngay!';
+    t.textContent = '✓ Đã copy "' + name + '" — Dán gửi Zalo ngay!';
     t.style.display = 'block';
-    setTimeout(() => t.style.display = 'none', 3000);
+    setTimeout(() => { t.style.display = 'none'; }, 3200);
   };
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(msg).then(show).catch(() => window.prompt('Copy gửi Zalo:', msg));
@@ -136,4 +146,5 @@ function pickDemo(name) {
   }
 }
 </script>
-</body></html>
+</body>
+</html>

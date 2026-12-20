@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mẫu 3: Sương Sớm Boutique — Bản Mây – Hazy Gable Homestay & Coffee</title>
+<meta name="description" content="Bản Mây – Hazy Gable Homestay & Coffee Bảo Lộc · Phong cách Boutique Editorial sáng ấm kết hợp chương Điện Ảnh Đêm BBQ & Săn Mây." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F9F5EE;
+    --cream-deep: #EFE7DA;
+    --white: #FFFFFF;
+    --ink: #221C16;
+    --muted: #6E6256;
+    --earth: #8B4E24;
+    --line: #E3D8C8;
+
+    --noir: #11141A;
+    --noir-card: #181D26;
+    --gold: #E6A95D;
+    --noir-line: rgba(255,255,255,.11);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font-family: "Be Vietnam Pro", -apple-system, sans-serif; line-height: 1.65; }
+  h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+
+  /* Demo ribbon */
+  .demo-ribbon { position: sticky; top: 0; z-index: 95; background: rgba(17,20,26,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--noir-line); }
+  .demo-ribbon-inner { max-width: 1180px; margin: 0 auto; padding: 9px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; overflow-x: auto; }
+  .dr-label { font-size: 11px; letter-spacing: .16em; font-weight: 700; color: var(--gold); white-space: nowrap; text-transform: uppercase; }
+  .dr-links { display: flex; gap: 6px; white-space: nowrap; }
+  .dr-links a { color: #CFD6E0; text-decoration: none; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 99px; transition: .18s; }
+  .dr-links a:hover { background: rgba(255,255,255,.1); color: #fff; }
+  .dr-links a.active { background: var(--gold); color: #16110B; }
+
+  /* Light boutique header */
+  .boutique-nav { background: var(--cream); border-bottom: 1px solid var(--line); padding: 16px 0; }
+  .bn-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .bn-brand { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; line-height: 1.1; }
+  .bn-brand strong { font-family: "Cormorant Garamond", serif; font-size: 27px; letter-spacing: .02em; }
+  .bn-brand span { font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--earth); font-weight: 700; }
+  .bn-links { display: flex; align-items: center; gap: 22px; }
+  .bn-links a { text-decoration: none; color: var(--muted); font-size: 13.5px; font-weight: 500; }
+  .bn-links a:hover { color: var(--ink); }
+  .bn-cta { background: var(--ink); color: #fff !important; padding: 9px 18px; border-radius: 99px; font-weight: 600 !important; }
+  .bn-cta:hover { background: var(--earth) !important; }
+
+  /* HERO: EDITORIAL FRAMED CINEMA */
+  .hero-wrap { padding: 26px 0 40px; }
+  .hero-frame { position: relative; min-height: 80vh; border-radius: 30px; overflow: hidden; display: flex; align-items: flex-end; box-shadow: 0 24px 60px rgba(34,28,22,.16); }
+  .hero-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+  .hero-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(17,20,26,.12) 0%, rgba(17,20,26,.22) 45%, rgba(17,20,26,.86) 100%); }
+  .hf-body { position: relative; z-index: 2; padding: 48px 52px; width: 100%; display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; color: #fff; }
+  .hf-left { max-width: 680px; }
+  .eyebrow { display: inline-block; font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase; color: #F4CE95; font-weight: 700; margin-bottom: 12px; }
+  .hf-left h1 { font-size: clamp(38px, 6vw, 68px); line-height: 1.05; margin: 0 0 16px; color: #fff; }
+  .hf-left h1 em { font-style: italic; font-weight: 500; color: #FCE1B8; }
+  .hf-left p { margin: 0 0 26px; font-size: 15.5px; color: rgba(255,255,255,.9); font-weight: 300; }
+  .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-cream { background: var(--cream); color: var(--ink); padding: 13px 26px; border-radius: 99px; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .btn-cream:hover { background: var(--gold); }
+  .btn-glass { border: 1px solid rgba(255,255,255,.55); background: rgba(17,20,26,.35); backdrop-filter: blur(8px); color: #fff; padding: 13px 24px; border-radius: 99px; font-weight: 600; font-size: 14px; text-decoration: none; }
+  .hf-badge-card { background: rgba(17,20,26,.68); backdrop-filter: blur(12px); border: 1px solid rgba(230,169,93,.45); border-radius: 20px; padding: 20px 24px; min-width: 260px; }
+  .hf-badge-card small { color: var(--gold); text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 700; display: block; }
+  .hf-badge-card strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 28px; color: #fff; margin: 4px 0; line-height: 1.15; }
+  .hf-badge-card span { font-size: 12.5px; color: #D3DAE3; }
+
+  /* STORY SECTION (LIGHT EDITORIAL) */
+  section { padding: 80px 0; }
+  .kicker { color: var(--earth); font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; display: block; }
+  .sec-title { font-size: clamp(32px, 4.4vw, 48px); line-height: 1.12; margin: 8px 0 14px; }
+  .sec-sub { color: var(--muted); max-width: 660px; margin: 0 0 36px; font-size: 15px; }
+
+  .story-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 44px; align-items: center; }
+  .story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .story-photos img { width: 100%; border-radius: 18px; aspect-ratio: 3/4; object-fit: cover; box-shadow: 0 12px 30px rgba(34,28,22,.08); }
+  .story-photos img:nth-child(2) { margin-top: 28px; }
+  .pillars-2x2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 24px; }
+  .p-box { border-top: 1px solid var(--line); padding-top: 14px; }
+  .p-box h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--earth); font-weight: 700; }
+  .p-box p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+  /* ROOMS SHOWCASE WITH QUICK FILTER TABS (LIGHT CREAM) */
+  .rooms-sec { background: var(--cream-deep); }
+  .room-tabs-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+  .rtab { border: 1px solid var(--line); background: var(--white); color: var(--muted); padding: 10px 20px; border-radius: 99px; font-size: 13.5px; font-weight: 600; cursor: pointer; font-family: inherit; transition: .15s; }
+  .rtab.is-active, .rtab:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+  .rooms-cards-v3 { display: flex; flex-direction: column; gap: 30px; }
+  .r3-card { background: var(--white); border: 1px solid var(--line); border-radius: 26px; overflow: hidden; display: grid; grid-template-columns: 1.15fr .85fr; box-shadow: 0 14px 36px rgba(34,28,22,.05); }
+  .r3-media { padding: 14px; background: #FAF7F2; display: flex; flex-direction: column; gap: 8px; }
+  .r3-main { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 16/11; }
+  .r3-main img { width: 100%; height: 100%; object-fit: cover; }
+  .r3-zoom { position: absolute; right: 12px; bottom: 12px; background: rgba(17,20,26,.72); color: #fff; font-size: 11.5px; padding: 4px 10px; border-radius: 99px; pointer-events: none; }
+  .r3-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .r3-strip.c4 { grid-template-columns: repeat(4, 1fr); }
+  .r3-th { padding: 0; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: none; aspect-ratio: 4/3; cursor: pointer; opacity: .7; transition: .15s; }
+  .r3-th img { width: 100%; height: 100%; object-fit: cover; }
+  .r3-th:hover, .r3-th.is-active { opacity: 1; border-color: var(--earth); }
+
+  .r3-body { padding: 32px 34px; display: flex; flex-direction: column; }
+  .r3-body h3 { font-size: 36px; margin: 6px 0 8px; line-height: 1.1; }
+  .r3-price-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
+  .r3-pill { background: #F7F1E7; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; }
+  .r3-pill small { display: block; font-size: 11px; color: var(--muted); }
+  .r3-pill b { color: var(--earth); font-size: 15.5px; }
+  .r3-body p { font-size: 14.5px; color: #4A4036; margin: 0 0 16px; }
+  .r3-feats { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 22px; }
+  .r3-feats span { font-size: 12px; padding: 5px 11px; border-radius: 99px; background: #F3EAE0; color: #5C3A1E; font-weight: 500; }
+  .r3-acts { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn-ink { background: var(--ink); color: #fff; border: none; padding: 12px 22px; border-radius: 99px; font-weight: 600; font-size: 13.5px; cursor: pointer; font-family: inherit; }
+  .btn-ink:hover { background: var(--earth); }
+  .btn-out { border: 1px solid var(--line); color: var(--ink); padding: 12px 18px; border-radius: 99px; font-weight: 600; font-size: 13.5px; text-decoration: none; }
+
+  /* DARK CINEMA INTERLUDE (Mẫu 2 soul right in the heart of Mẫu 1!) */
+  .cinema-interlude { background: var(--noir); color: #F5F1EA; padding: 92px 0; }
+  .ci-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 34px; }
+  .kicker-gold { color: var(--gold); font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; display: block; }
+  .ci-head p { color: #9FA9B6; max-width: 520px; margin: 0; font-size: 14.5px; }
+  .ci-bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+  .ci-tile { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--noir-line); min-height: 270px; background: var(--noir-card); }
+  .ci-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
+  .ci-tile:hover img { transform: scale(1.05); }
+  .ci-tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgba(11,13,17,.88) 100%); pointer-events: none; }
+  .ci-cap { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 20px; pointer-events: none; }
+  .ci-cap small { color: var(--gold); font-size: 11px; text-transform: uppercase; letter-spacing: .14em; font-weight: 700; }
+  .ci-cap h4 { font-family: "Cormorant Garamond", serif; font-size: 24px; margin: 3px 0 0; color: #fff; font-weight: 600; }
+  .span-7 { grid-column: span 7; min-height: 360px; }
+  .span-5 { grid-column: span 5; min-height: 360px; }
+  .span-4 { grid-column: span 4; min-height: 280px; }
+  .span-6 { grid-column: span 6; min-height: 280px; }
+
+  /* BOOKING & ROUTE (LIGHT BOUTIQUE 2-COLUMN) */
+  .book-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 26px; align-items: start; }
+  .bm-booking { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 28px; box-shadow: 0 12px 32px rgba(34,28,22,.05); }
+  .bm-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .bm-field { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; font-weight: 600; color: var(--ink); }
+  .bm-field input, .bm-field select { width: 100%; padding: 11px 13px; border-radius: 11px; font-size: 14px; font-family: inherit; border: 1px solid var(--line); background: var(--cream); color: var(--ink); }
+  .bm-toggle { display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 13.5px; cursor: pointer; }
+  .bm-toggle input { width: 18px; height: 18px; accent-color: var(--earth); }
+  .bm-note-cap { margin-top: 8px; font-size: 12.5px; color: var(--earth); font-weight: 500; }
+  .bm-result { margin-top: 18px; padding-top: 18px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 12px; }
+  .bm-prices { display: flex; flex-wrap: wrap; gap: 24px; align-items: baseline; }
+  .bm-prices small { display: block; font-size: 12px; color: var(--muted); }
+  .bm-prices strong { font-size: 32px; color: var(--earth); }
+  .bm-prices b { font-size: 20px; color: var(--ink); }
+  .bm-breakdown { font-size: 13.5px; color: #4C4238; line-height: 1.65; }
+  .bm-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .bm-btn-primary, .bm-btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 20px; border-radius: 12px; font-weight: 700; font-size: 14px; cursor: pointer; text-decoration: none; border: 1px solid transparent; font-family: inherit; }
+  .bm-btn-primary { background: var(--ink); color: #fff; flex: 1; }
+  .bm-btn-primary:hover { background: var(--earth); }
+  .bm-btn-outline { border-color: var(--earth); color: var(--earth); background: transparent; flex: 1; }
+
+  .side-stack { display: flex; flex-direction: column; gap: 18px; }
+  .side-card { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: 24px; }
+  .side-card.dark-route { background: var(--noir); color: #F5F1EA; border-color: var(--noir-line); }
+  .side-card h3 { font-size: 26px; margin: 0 0 10px; line-height: 1.15; }
+  .warn-pill { background: rgba(230,96,64,.16); border: 1px solid rgba(230,96,64,.45); color: #FFD2C5; border-radius: 12px; padding: 11px 13px; font-size: 13px; margin-bottom: 12px; }
+  .side-card ul { margin: 0; padding-left: 18px; font-size: 13.5px; }
+  .side-card li { margin-bottom: 7px; }
+  .dark-route ul { color: #B8C1CE; }
+  .dark-route strong { color: #fff; }
+  .route-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .route-pills a { border: 1px solid rgba(230,169,93,.5); color: var(--gold); text-decoration: none; font-size: 12.5px; font-weight: 600; padding: 8px 13px; border-radius: 99px; }
+  .route-pills a:hover { background: var(--gold); color: #161009; }
+
+  footer { background: var(--cream-deep); border-top: 1px solid var(--line); padding: 42px 0; color: var(--muted); font-size: 13.5px; }
+  footer a { color: var(--earth); text-decoration: none; font-weight: 600; }
+
+  @media (max-width: 960px) {
+    .story-grid, .r3-card, .book-layout { grid-template-columns: 1fr; }
+    .span-7, .span-5, .span-4, .span-6 { grid-column: span 12; min-height: 260px; }
+    .bn-links { display: none; }
+    .hf-body { padding: 28px 24px; }
+  }
+  @media (max-width: 560px) {
+    .pillars-2x2, .bm-grid { grid-template-columns: 1fr; }
+    .bm-actions { flex-direction: column; }
+    .r3-body { padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-ribbon">
+  <div class="demo-ribbon-inner">
+    <span class="dr-label">BẢN MÂY · 3 MẪU KẾT HỢP (MẪU 2 × MẪU 1)</span>
+    <nav class="dr-links">
+      <a href="index.html">← Trang chọn mẫu</a>
+      <a href="mau-1-binh-minh-dem-may.html">Mẫu 1 · Bình Minh & Đêm Mây</a>
+      <a href="mau-2-hazy-noir-editorial.html">Mẫu 2 · Noir Editorial</a>
+      <a href="mau-3-suong-som-boutique.html" class="active">Mẫu 3 · Sương Sớm Boutique</a>
+    </nav>
+  </div>
+</div>
+
+<nav class="boutique-nav">
+  <div class="wrap bn-in">
+    <a class="bn-brand" href="#"><strong>Bản Mây</strong><span>Hazy Gable · Bảo Lộc</span></a>
+    <div class="bn-links">
+      <a href="#cau-chuyen">Câu chuyện</a>
+      <a href="#hang-phong">3 Hạng phòng</a>
+      <a href="#khong-gian">Đêm BBQ &amp; Biển Mây</a>
+      <a href="#chi-duong">Chỉ đường</a>
+      <a href="#dat-phong" class="bn-cta">Tính giá &amp; Đặt phòng</a>
+    </div>
+  </div>
+</nav>
+
+<!-- EDITORIAL FRAMED CINEMA HERO -->
+<div class="wrap hero-wrap">
+  <header class="hero-frame">
+    <img src="assets/hero-sunrise-wide.jpg" alt="Biển mây bình minh rực rỡ tại Bản Mây – Hazy Gable" />
+    <div class="hf-body">
+      <div class="hf-left">
+        <span class="eyebrow">Thôn 16, Lộc Thành · Bảo Lộc · Độ cao ~1.000m</span>
+        <h1>Bản Mây – Hazy Gable<br/><em>Chạm mây sớm, ấm đêm cao nguyên</em></h1>
+        <p>Chỉ 3 căn nhà trắng riêng tư giữa thung lũng mây — trọn gói BBQ tối tự nướng, ăn sáng mì tôm trứng nóng và 1 ly cafe sáng bên biển mây.</p>
+        <div class="hero-btns">
+          <a class="btn-cream" href="#dat-phong">Tính giá trọn gói ngay</a>
+          <a class="btn-glass" href="#hang-phong">Xem 3 hạng phòng thật</a>
+        </div>
+      </div>
+      <div class="hf-badge-card">
+        <small>Trọn gói 2026–2027</small>
+        <strong>Từ 1tr / khách</strong>
+        <span>Phòng + BBQ tối + Ăn sáng + Cafe sáng<br/>Chỉ lưu trú không ăn: −300k/người/đêm</span>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- LIGHT EDITORIAL STORY -->
+<section id="cau-chuyen">
+  <div class="wrap story-grid">
+    <div>
+      <span class="kicker">Triết lý nghỉ dưỡng</span>
+      <h2 class="sec-title">Một buổi sáng chậm lại, mở mắt thấy biển mây trắng xóa</h2>
+      <p class="sec-sub">Không xô bồ, không khói bụi thành phố — Bản Mây giữ quy mô tinh gọn đúng 3 căn (tối đa 18 khách toàn khu) để mỗi buổi sáng 5h30 ngắm mây hay đêm BBQ se lạnh 16–19°C đều trọn vẹn ấm áp.</p>
+      <div class="pillars-2x2">
+        <div class="p-box"><h4>☁️ Săn mây tại giường ~1.000m</h4><p>Biển mây thường cuộn dày lúc 05h30–07h30 ngay trước ô kính và khu thưởng thức cafe săn mây.</p></div>
+        <div class="p-box"><h4>🔥 Trọn gói ăn tối BBQ &amp; Ăn sáng</h4><p>Quản gia nhóm sẵn bếp than hồng để bạn tự nướng BBQ, sáng có mì tôm trứng &amp; 1 thức uống sáng.</p></div>
+        <div class="p-box"><h4>🎂 Sinh nhật nhỏ &amp; Ghé chơi</h4><p>Hỗ trợ làm sinh nhật nhỏ trong BBQ (công setup 500k). Bạn ghé chơi không ngủ lại miễn phụ thu.</p></div>
+        <div class="p-box"><h4>🌿 Gần Thác K'Mai &amp; Linh Quy</h4><p>Cách Thác K'Mai chỉ 700m, tiện ghé Chùa Linh Quy Pháp Ấn, Đồi chè Tâm Châu và Thác Dambri.</p></div>
+      </div>
+    </div>
+    <div class="story-photos">
+      <img src="assets/space-deck-chair-clouds.jpg" alt="Ghế thư giãn ngắm biển mây tại Bản Mây" data-lightbox="story" data-caption="Góc ghế thư giãn trên sàn gỗ nhìn ra biển mây sáng sớm." />
+      <img src="assets/space-coffee-cup-clouds.jpg" alt="Ly cafe Bản Mây – Hazy Gable" data-lightbox="story" data-caption="Thưởng thức cafe săn mây tại Bản Mây – không thu vé vào cổng." />
+    </div>
+  </div>
+</section>
+
+<!-- 3 ROOMS WITH QUICK TABS -->
+<section id="hang-phong" class="rooms-sec">
+  <div class="wrap">
+    <span class="kicker">3 Hạng phòng thật · Bảng giá chốt mới nhất</span>
+    <h2 class="sec-title">Chọn căn phòng phù hợp với chuyến đi của bạn</h2>
+    <p class="sec-sub">Lễ trong năm tính giá cuối tuần; Tết Nguyên Đán (Mùng 1–5) tăng 20% giá cuối tuần; ở từ 2 đêm giảm 10% tổng bill trọn gói (trừ Tết). Bấm ảnh để xem chi tiết từng góc phòng.</p>
+
+    <div class="room-tabs-bar" data-gal-tabs="#rooms-list-m3">
+      <button type="button" class="rtab is-active" data-cat="all">Xem cả 3 hạng phòng</button>
+      <button type="button" class="rtab" data-cat="master">01 · Phòng Master (Cặp đôi)</button>
+      <button type="button" class="rtab" data-cat="room1">02 · Phòng số 1 (View mây 2–8 khách)</button>
+      <button type="button" class="rtab" data-cat="room2">03 · Phòng số 2 (Tiết kiệm 2–8 khách)</button>
+    </div>
+
+    <div class="rooms-cards-v3" id="rooms-list-m3">
+      <!-- MASTER -->
+      <article class="r3-card" data-item-cat="master">
+        <div class="r3-media" data-room-gallery>
+          <div class="r3-main">
+            <img data-room-main data-lightbox="v3-master" src="assets/master-new-clouds-wide.jpg" alt="Phòng Master nhìn ra biển mây" data-caption="Phòng Master: Ô kính lớn săn mây ngay tại giường King 1m8×2m." />
+            <span class="r3-zoom">🔍 Phóng to</span>
+          </div>
+          <div class="r3-strip">
+            <button type="button" class="r3-th is-active" data-room-thumb data-src="assets/master-new-clouds-wide.jpg" data-cap="Phòng Master: Giường King hướng biển mây"><img src="assets/master-new-clouds-wide.jpg" alt="Master 1" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/master-new-sunrise-wide.jpg" data-cap="Phòng Master: Đón ánh mặt trời bình minh"><img src="assets/master-new-sunrise-wide.jpg" alt="Master 2" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/master-new-balcony-clouds.jpg" data-cap="Phòng Master: Ban công riêng ngắm mây"><img src="assets/master-new-balcony-clouds.jpg" alt="Master 3" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/master-day.jpg" data-cap="Phòng Master: Ngoại cảnh căn độc lập giữa sân cỏ"><img src="assets/master-day.jpg" alt="Master 4" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/master-night.jpg" data-cap="Phòng Master: Lên đèn vàng ấm ban đêm"><img src="assets/master-night.jpg" alt="Master 5" /></button>
+          </div>
+        </div>
+        <div class="r3-body">
+          <span class="kicker">Riêng tư nhất · 1 căn độc lập</span>
+          <h3>Phòng Master</h3>
+          <div class="r3-price-pills">
+            <div class="r3-pill"><small>Ngày thường</small><b>1,1tr / khách</b></div>
+            <div class="r3-pill"><small>Thứ 6–7 &amp; Lễ</small><b>1,2tr / khách</b></div>
+            <div class="r3-pill"><small>Tết Mùng 1–5</small><b>1,44tr / khách</b></div>
+          </div>
+          <p>Căn nhà trắng tách biệt giữa thảm cỏ và giàn hoa giấy. Ô kính lớn săn mây tại giường King 1m8×2m, có rèm, ban công riêng, sân nướng BBQ riêng tư và WC riêng. Chuẩn 2 người lớn (+ bé &lt;12t; NL thứ 3 ngủ ghế tình yêu +700k/đêm).</p>
+          <div class="r3-feats">
+            <span>Giường King 1m8×2m</span><span>Sân BBQ riêng tư</span><span>Ban công riêng</span><span>WC riêng</span>
+          </div>
+          <div class="r3-acts">
+            <button type="button" class="btn-ink" onclick="banMaySelectRoom('master')">Tính giá Phòng Master</button>
+            <a class="btn-out" href="https://zalo.me/0779721107" target="_blank" rel="noopener">Nhắn Zalo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PHÒNG 1 -->
+      <article class="r3-card" data-item-cat="room1">
+        <div class="r3-media" data-room-gallery>
+          <div class="r3-main">
+            <img data-room-main data-lightbox="v3-p1" src="assets/p1-new-bed-sunrise.jpg" alt="Phòng số 1 bình minh 2 mặt kính" data-caption="Phòng số 1: Góc kính 2 mặt đón trọn biển mây buổi sớm." />
+            <span class="r3-zoom">🔍 Phóng to</span>
+          </div>
+          <div class="r3-strip">
+            <button type="button" class="r3-th is-active" data-room-thumb data-src="assets/p1-new-bed-sunrise.jpg" data-cap="Phòng số 1: View 2 mặt kính săn mây bình minh"><img src="assets/p1-new-bed-sunrise.jpg" alt="P1 1" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/p1-new-guest-dawn.jpg" data-cap="Phòng số 1: Mở mắt thấy mây tràn ngay khung kính"><img src="assets/p1-new-guest-dawn.jpg" alt="P1 2" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/p1-ground-gold-clouds.jpg" data-cap="Phòng số 1 tầng trệt: Giường 1m6×2m hướng thung lũng mây"><img src="assets/p1-ground-gold-clouds.jpg" alt="P1 3" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/p1-loft-clouds.jpg" data-cap="Phòng số 1 trên gác mái: View nhìn thẳng ra biển mây"><img src="assets/p1-loft-clouds.jpg" alt="P1 4" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/room1-exterior.jpg" data-cap="Khu nhà trắng 2 tầng Bản Mây"><img src="assets/room1-exterior.jpg" alt="P1 5" /></button>
+          </div>
+        </div>
+        <div class="r3-body">
+          <span class="kicker">View săn mây tràn ngập · 2 – 8 khách</span>
+          <h3>Phòng số 1</h3>
+          <div class="r3-price-pills">
+            <div class="r3-pill"><small>Ngày thường</small><b>1,1tr / khách</b></div>
+            <div class="r3-pill"><small>Thứ 6–7 &amp; Lễ</small><b>1,2tr / khách</b></div>
+            <div class="r3-pill"><small>&gt;4 NL · Tết</small><b>900k · 1,44tr</b></div>
+          </div>
+          <p>Ô kính góc 2 mặt hướng thẳng biển mây. Tầng trệt có giường 1m6×2m, cầu thang có tay vịn lên gác lớn với 3 nệm đôi, rèm đầy đủ, ban công chung và WC riêng. Lý tưởng cho nhóm bạn &amp; gia đình 2–8 khách.</p>
+          <div class="r3-feats">
+            <span>View 2 mặt kính</span><span>Gác 3 nệm đôi</span><span>Cầu thang tay vịn</span><span>WC riêng</span><span>&gt;4 NL còn 900k</span>
+          </div>
+          <div class="r3-acts">
+            <button type="button" class="btn-ink" onclick="banMaySelectRoom('room1')">Tính giá Phòng số 1</button>
+            <a class="btn-out" href="https://zalo.me/0779721107" target="_blank" rel="noopener">Nhắn Zalo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PHÒNG 2 -->
+      <article class="r3-card" data-item-cat="room2">
+        <div class="r3-media" data-room-gallery>
+          <div class="r3-main">
+            <img data-room-main data-lightbox="v3-p2" src="assets/p2-ground-bed.jpg" alt="Phòng số 2 tầng trệt" data-caption="Phòng số 2 tầng trệt: Giường 1m6×2m gọn sạch, rèm cửa sáng ấm." />
+            <span class="r3-zoom">🔍 Phóng to</span>
+          </div>
+          <div class="r3-strip c4">
+            <button type="button" class="r3-th is-active" data-room-thumb data-src="assets/p2-ground-bed.jpg" data-cap="Phòng số 2 tầng trệt: Giường 1m6×2m có rèm thoáng sáng"><img src="assets/p2-ground-bed.jpg" alt="P2 1" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/p2-loft-railing.jpg" data-cap="Phòng số 2 gác áp mái: Lan can tay vịn chắc chắn"><img src="assets/p2-loft-railing.jpg" alt="P2 2" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/p2-loft-bed.jpg" data-cap="Phòng số 2 gác áp mái: Nệm rộng êm ái cho nhóm đông"><img src="assets/p2-loft-bed.jpg" alt="P2 3" /></button>
+            <button type="button" class="r3-th" data-room-thumb data-src="assets/room1-exterior-wide.jpg" data-cap="Khu nhà trắng 2 tầng gồm Phòng số 1 và Phòng số 2"><img src="assets/room1-exterior-wide.jpg" alt="P2 4" /></button>
+          </div>
+        </div>
+        <div class="r3-body">
+          <span class="kicker">Gác rộng tiết kiệm · 2 – 8 khách</span>
+          <h3>Phòng số 2</h3>
+          <div class="r3-price-pills">
+            <div class="r3-pill"><small>Ngày thường</small><b>1tr / khách</b></div>
+            <div class="r3-pill"><small>Thứ 6–7 &amp; Lễ</small><b>1,1tr / khách</b></div>
+            <div class="r3-pill"><small>&gt;4 NL · Tết</small><b>850k · 1,32tr</b></div>
+          </div>
+          <p>Giường 1m6×2m tầng trệt cùng gác áp mái rộng cho nhóm đông có cầu thang tay vịn, rèm đầy đủ, ban công chung và WC riêng. View trong phòng hạn chế hơn nhưng mức giá mềm nhất khu cho nhóm 2–8 khách.</p>
+          <div class="r3-feats">
+            <span>2 – 8 khách</span><span>Gác áp mái rộng</span><span>Cầu thang tay vịn</span><span>WC riêng</span><span>&gt;4 NL còn 850k</span>
+          </div>
+          <div class="r3-acts">
+            <button type="button" class="btn-ink" onclick="banMaySelectRoom('room2')">Tính giá Phòng số 2</button>
+            <a class="btn-out" href="https://zalo.me/0779721107" target="_blank" rel="noopener">Nhắn Zalo</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DARK CINEMA INTERLUDE: KHÔNG GIAN HOME & ĐÊM BBQ -->
+<section id="khong-gian" class="cinema-interlude">
+  <div class="wrap">
+    <div class="ci-head">
+      <div>
+        <span class="kicker-gold">Khoảnh khắc điện ảnh · Ảnh thật 100%</span>
+        <h2 class="sec-title" style="color:#fff;margin-bottom:0;">Không gian Home, Đêm BBQ &amp; Biển Mây</h2>
+      </div>
+      <p>Chạm vào từng bức ảnh để phóng to toàn màn hình — trọn vẹn không khí từ đêm BBQ ánh đèn vàng ấm áp tới sáng sớm bình minh chạm biển mây.</p>
+    </div>
+
+    <div class="ci-bento">
+      <div class="ci-tile span-7">
+        <img src="assets/master-new-bbq-night-view.jpg" alt="Đêm BBQ nhìn ra thung lũng ánh đèn" data-lightbox="v3gal" data-caption="Sân BBQ buổi tối nhìn xuống thung lũng ánh đèn Bảo Lộc lung linh." />
+        <div class="ci-cap"><small>Đêm cao nguyên 16–19°C</small><h4>Đêm BBQ &amp; Ánh đèn thung lũng</h4></div>
+      </div>
+      <div class="ci-tile span-5">
+        <img src="assets/space-couple-sunrise-deck.jpg" alt="Cặp đôi ngắm bình minh trên biển mây" data-lightbox="v3gal" data-caption="Bình minh rực rỡ trên biển mây nhìn từ sàn gỗ săn mây Bản Mây." />
+        <div class="ci-cap"><small>05h30 sáng</small><h4>Sàn gỗ đón bình minh</h4></div>
+      </div>
+      <div class="ci-tile span-4">
+        <img src="assets/space-birthday-bbq.jpg" alt="Tiệc sinh nhật nhỏ trong buổi BBQ" data-lightbox="v3gal" data-caption="Hỗ trợ làm sinh nhật nhỏ trong buổi BBQ (chọn mẫu bánh & hoa, công setup 500k)." />
+        <div class="ci-cap"><small>Setup theo yêu cầu</small><h4>Sinh nhật nhỏ trong BBQ</h4></div>
+      </div>
+      <div class="ci-tile span-4">
+        <img src="assets/space-bbq-feast-night.jpg" alt="Tiệc BBQ tối ngoài trời cho gia đình & nhóm bạn" data-lightbox="v3gal" data-caption="Tiệc BBQ tối ngoài trời đầy đặn cho nhóm bạn và gia đình." />
+        <div class="ci-cap"><small>Tự nướng bếp than</small><h4>Tiệc BBQ ngoài trời</h4></div>
+      </div>
+      <div class="ci-tile span-4">
+        <img src="assets/space-window-dawn.jpg" alt="Khung cửa kính ngắm biển mây bình minh" data-lightbox="v3gal" data-caption="Biển mây cuộn ngay ngoài ô cửa kính lúc bình minh." />
+        <div class="ci-cap"><small>Độ cao ~1.000m</small><h4>Mở rèm là thấy mây</h4></div>
+      </div>
+      <div class="ci-tile span-6">
+        <img src="assets/hero-parking-clouds.jpg" alt="Sân đậu xe 4–7 chỗ trước biển mây" data-lightbox="v3gal" data-caption="Sân đậu xe máy và ô tô 4–7 chỗ miễn phí ngay trong khuôn viên." />
+        <div class="ci-cap"><small>Miễn phí trong sân</small><h4>Sân đậu xe 4–7 chỗ ngắm mây</h4></div>
+      </div>
+      <div class="ci-tile span-6">
+        <img src="assets/master-night.jpg" alt="Căn Master lên đèn vàng ấm ban đêm" data-lightbox="v3gal" data-caption="Kiến trúc nhà trắng lên đèn ấm áp giữa đồi hoa về đêm." />
+        <div class="ci-cap"><small>Kiến trúc nhà trắng</small><h4>Bản Mây lên đèn về đêm</h4></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING + ROUTE (LIGHT BOUTIQUE 2-COL) -->
+<section id="dat-phong">
+  <div class="wrap">
+    <span class="kicker">Đặt phòng trực tiếp · Giá gốc từ chủ home</span>
+    <h2 class="sec-title">Tính giá nhanh &amp; Hướng dẫn lên Bản Mây</h2>
+    <p class="sec-sub">Nhập ngày đi và số khách để xem ngay tổng chi phí trọn gói (hoặc chỉ lưu trú trừ 300k/khách), rồi copy gửi thẳng Zalo <strong>0779 721 107</strong> để Bé Mây giữ lịch 24/7.</p>
+
+    <div class="book-layout">
+      <div id="bm-booking" class="bm-booking">
+        <div class="bm-grid">
+          <label class="bm-field">
+            <span>Chọn hạng phòng</span>
+            <select data-bm="room">
+              <option value="master">Phòng Master (1,1tr / 1,2tr)</option>
+              <option value="room1">Phòng số 1 (1,1tr / 1,2tr · &gt;4 NL: 900k)</option>
+              <option value="room2">Phòng số 2 (1tr / 1,1tr · &gt;4 NL: 850k)</option>
+            </select>
+          </label>
+          <label class="bm-field">
+            <span>Ngày nhận phòng</span>
+            <input type="date" data-bm="checkin" />
+          </label>
+          <label class="bm-field">
+            <span>Loại ngày</span>
+            <select data-bm="tier">
+              <option value="weekday">Ngày thường (CN – T5)</option>
+              <option value="weekend">Thứ 6 – Thứ 7</option>
+              <option value="holiday">Lễ trong năm (giá cuối tuần)</option>
+              <option value="tet">Tết Nguyên Đán (Mùng 1–5 · +20%)</option>
+            </select>
+          </label>
+          <label class="bm-field">
+            <span>Số đêm</span>
+            <input type="number" min="1" max="14" value="1" data-bm="nights" />
+          </label>
+          <label class="bm-field">
+            <span>Người lớn (≥12 tuổi)</span>
+            <input type="number" min="1" max="8" value="2" data-bm="adults" />
+          </label>
+          <label class="bm-field">
+            <span>Trẻ em (3 – 11 tuổi)</span>
+            <input type="number" min="0" max="6" value="0" data-bm="kidsMid" />
+          </label>
+          <label class="bm-field">
+            <span>Bé dưới 3 tuổi (miễn phí)</span>
+            <input type="number" min="0" max="4" value="0" data-bm="kidsFree" />
+          </label>
+          <label class="bm-field">
+            <span>Tên &amp; SĐT liên hệ</span>
+            <input type="text" data-bm="guestName" placeholder="VD: Anh Minh - 09xx..." />
+          </label>
+        </div>
+
+        <label class="bm-toggle">
+          <input type="checkbox" data-bm="noMeal" />
+          <span>Chỉ lưu trú — không dùng BBQ tối, ăn sáng, cafe (<b>trừ 300.000đ/người/đêm</b>)</span>
+        </label>
+        <div class="bm-note-cap" data-bm-out="capNote"></div>
+
+        <div class="bm-result">
+          <div class="bm-prices">
+            <div><small>Tạm tính tổng cộng</small><strong data-bm-out="total">2.200.000đ</strong></div>
+            <div><small>Tiền cọc giữ phòng</small><b data-bm-out="deposit">500.000đ</b></div>
+          </div>
+          <div class="bm-breakdown" data-bm-out="breakdown"></div>
+          <div class="bm-actions">
+            <button type="button" class="bm-btn-primary" data-bm-action="copy">📋 Copy đơn gửi Zalo</button>
+            <a class="bm-btn-outline" href="https://zalo.me/0779721107" target="_blank" rel="noopener">💬 Mở Zalo 0779 721 107</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="chi-duong" class="side-stack">
+        <div class="side-card dark-route">
+          <span class="kicker-gold" style="margin-bottom:6px;">Chỉ đường 2 chặng chuẩn</span>
+          <h3>Tránh đường xấu khi lên home</h3>
+          <div class="warn-pill">
+            <strong>⚠️ Tuyệt đối không đi:</strong> Đường <strong>Chi Lăng</strong> (Google hiện là không bấm), không vào <strong>Blao Sê Rê</strong> hay <strong>đường tránh QL20</strong>.
+          </div>
+          <ul>
+            <li><strong>Chặng 1:</strong> Bờ hồ Bảo Lộc → ngã ba Đại Bình (QL20–QL55) → rẽ QL55 ~5km tới <strong>Kho sầu riêng anh Hùng</strong>.</li>
+            <li><strong>Chặng 2:</strong> Rẽ đường <strong>Đèo Mây Lộc Thành</strong> tới Bản Mây. Xe 4–7 chỗ lên tận sân (xe 12–16 chỗ đậu chân dốc).</li>
+          </ul>
+          <div class="route-pills">
+            <a href="https://maps.app.goo.gl/xm5MA9NZgYqobrHx7" target="_blank" rel="noopener">📍 Kho sầu riêng anh Hùng</a>
+            <a href="https://maps.app.goo.gl/qNfewFXL1JX1gfJ86" target="_blank" rel="noopener">📍 Bản Mây – Hazy Gable</a>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <span class="kicker" style="margin-bottom:6px;">Lưu ý minh bạch</span>
+          <h3>Thông tin cần biết</h3>
+          <ul style="color:var(--muted);">
+            <li><strong style="color:var(--ink);">Giờ nhận/trả:</strong> 14h00 – 12h00 (nhận sớm 9h–14h miễn phí khi trống; 5h–9h +700k/phòng).</li>
+            <li><strong style="color:var(--ink);">Cọc giữ phòng:</strong> 500k/phòng (nhóm ≥4 khách từ 12t cọc 30%) qua duy nhất <strong style="color:var(--ink);">Vietcombank 7779721107 — Trần Văn Phước</strong>.</li>
+            <li><strong style="color:var(--ink);">Bếp &amp; Ghé chơi:</strong> Thuê Phòng 1 &amp; 2 không dùng bếp riêng tư. Bạn ghé chơi không ngủ lại miễn phụ thu, ăn BBQ +300k/khách (báo trước 8h).</li>
+            <li><strong style="color:var(--ink);">Nội quy:</strong> Loa kéo tới 22h00; không nhận thú cưng; không mang sầu riêng vào phòng/tủ lạnh; yêu cầu CCCD/VNeID mức 2.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center;">
+    <div><strong style="color:var(--ink);">Bản Mây – Hazy Gable Homestay &amp; Coffee</strong> · Thôn 16, xã Lộc Thành (Bảo Lâm 3), Bảo Lộc, Lâm Đồng</div>
+    <div>Zalo / Hotline: <strong style="color:var(--earth);">0779 721 107</strong> · <a href="https://maps.app.goo.gl/qNfewFXL1JX1gfJ86" target="_blank" rel="noopener">Google Maps</a> · <a href="https://www.facebook.com/Doimay.Glamping" target="_blank" rel="noopener">Fanpage</a></div>
+  </div>
+</footer>
+
+<script src="shared-booking.js"></script>
+<script>
+  initBanMayBooking('bm-booking');
+  initBanMayGallery();
+</script>
+</body>
+</html>
