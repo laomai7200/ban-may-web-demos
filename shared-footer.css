@@ -1,0 +1,323 @@
+/* Bản Mây – Hazy Gable · Shared Premium Footer (Dấu ấn · Bản quyền · QR Zalo · Back-to-top) */
+.bm-footer {
+  background: #0B0E13;
+  color: #EAE4D8;
+  border-top: 1px solid rgba(230, 168, 92, 0.28);
+  padding: 0;
+  font-size: 14px;
+  position: relative;
+}
+.bm-footer a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease, filter 0.18s ease;
+}
+.bm-ft-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+/* Strip 1: Dấu ấn Bản Mây */
+.bm-ft-awards {
+  border-bottom: 1px dashed rgba(230, 168, 92, 0.26);
+  padding: 30px 0;
+  background: linear-gradient(180deg, rgba(230, 168, 92, 0.07), rgba(11, 14, 19, 0));
+}
+.bm-ft-awards-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.bm-ft-awards-title {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #FDF9F0;
+  line-height: 1.15;
+}
+.bm-ft-awards-sub {
+  display: block;
+  font-family: "Be Vietnam Pro", -apple-system, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #E6A85C;
+  margin-top: 5px;
+  font-weight: 600;
+}
+.bm-badges {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.bm-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px 9px 10px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.035);
+  border: 1px solid rgba(230, 168, 92, 0.34);
+}
+.bm-badge-seal {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #EAB168, #BC782A);
+  color: #15100A;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  flex-shrink: 0;
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+.bm-badge-seal span {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.bm-badge-seal b {
+  font-size: 11.5px;
+  font-weight: 800;
+  margin-top: 1px;
+}
+.bm-badge-txt {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.bm-badge-txt strong {
+  font-size: 12.5px;
+  color: #FDF9F0;
+  font-weight: 600;
+}
+.bm-badge-txt span {
+  font-size: 11px;
+  color: rgba(234, 228, 216, 0.68);
+}
+
+/* Strip 2: Main 3-column copyright & QR block */
+.bm-ft-main {
+  padding: 40px 0 38px;
+}
+.bm-ft-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.45fr 1.05fr;
+  gap: 32px;
+  align-items: start;
+}
+.bm-ft-brand-name {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #E6A85C;
+  line-height: 1.08;
+  margin: 0;
+}
+.bm-ft-brand-tag {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(234, 228, 216, 0.65);
+  margin: 5px 0 18px;
+}
+.bm-ft-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.bm-soc {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(230, 168, 92, 0.38);
+  background: rgba(255, 253, 248, 0.04);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #FDF9F0;
+}
+.bm-soc:hover {
+  background: #E6A85C;
+  border-color: #E6A85C;
+  color: #15100A;
+}
+.bm-soc svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+.bm-ft-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+  color: rgba(234, 228, 216, 0.76);
+}
+.bm-ft-links a:hover {
+  color: #E6A85C;
+  text-decoration: underline;
+}
+
+.bm-ft-info p {
+  margin: 0 0 8px;
+  line-height: 1.62;
+  font-size: 13.5px;
+  color: rgba(234, 228, 216, 0.82);
+}
+.bm-ft-info p.bm-ft-copy {
+  color: #FDF9F0;
+  font-weight: 700;
+  font-size: 14.5px;
+  margin-bottom: 10px;
+}
+.bm-ft-info strong {
+  color: #FDF9F0;
+}
+.bm-ft-info a {
+  color: #E6A85C;
+  font-weight: 600;
+}
+.bm-ft-info a:hover {
+  text-decoration: underline;
+}
+.bm-ft-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.bm-ft-pill {
+  font-size: 11.5px;
+  padding: 5px 11px;
+  border-radius: 7px;
+  border: 1px solid rgba(230, 168, 92, 0.3);
+  color: rgba(253, 249, 240, 0.88);
+  background: rgba(230, 168, 92, 0.08);
+}
+
+.bm-ft-qr-col {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: flex-end;
+}
+.bm-qr-box {
+  background: #FFFDF8;
+  padding: 8px;
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  width: 118px;
+  flex-shrink: 0;
+  display: block;
+}
+.bm-qr-box img {
+  width: 102px;
+  height: 102px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+.bm-qr-cap {
+  font-size: 10.5px;
+  color: #161922;
+  font-weight: 700;
+  margin-top: 5px;
+  letter-spacing: 0.01em;
+}
+.bm-ft-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 164px;
+}
+.bm-ft-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 11px 15px;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+.bm-ft-cta-primary {
+  background: linear-gradient(135deg, #EAB168, #C47F30);
+  color: #161009 !important;
+}
+.bm-ft-cta-primary:hover {
+  filter: brightness(1.07);
+}
+.bm-ft-cta-ghost {
+  border: 1px solid rgba(230, 168, 92, 0.48);
+  background: rgba(255, 253, 248, 0.04);
+  color: #FDF9F0 !important;
+}
+.bm-ft-cta-ghost:hover {
+  background: rgba(230, 168, 92, 0.14);
+  border-color: #E6A85C;
+}
+
+/* Floating Back-to-top button */
+.bm-backtop {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  z-index: 80;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(230, 168, 92, 0.55);
+  background: rgba(14, 17, 23, 0.92);
+  backdrop-filter: blur(8px);
+  color: #E6A85C;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.32);
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+.bm-backtop:hover {
+  background: #E6A85C;
+  color: #15100A;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 960px) {
+  .bm-ft-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .bm-ft-qr-col {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 560px) {
+  .bm-badges {
+    gap: 10px;
+  }
+  .bm-badge {
+    width: 100%;
+  }
+  .bm-ft-qr-col {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .bm-ft-ctas {
+    width: 100%;
+  }
+}
